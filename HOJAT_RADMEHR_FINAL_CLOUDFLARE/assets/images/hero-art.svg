@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+  <defs>
+    <linearGradient id="sphere" x1="221" x2="526" y1="146" y2="508" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7F36A"/>
+      <stop offset=".43" stop-color="#9FC3A5"/>
+      <stop offset="1" stop-color="#607B70"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="306" x2="486" y1="247" y2="427" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FC7652"/>
+      <stop offset=".48" stop-color="#DA5B41"/>
+      <stop offset="1" stop-color="#873D34"/>
+    </linearGradient>
+    <linearGradient id="side" x1="390" x2="523" y1="330" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B84F3B"/>
+      <stop offset="1" stop-color="#512E2D"/>
+    </linearGradient>
+    <filter id="shadow" width="1.7" height="1.7" x="-.35" y="-.3" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path stroke="#D7F36A" stroke-opacity=".12" d="M28 0H0v28"/>
+    </pattern>
+    <clipPath id="sphere-clip"><circle cx="382" cy="324" r="177"/></clipPath>
+  </defs>
+  <g opacity=".78" stroke="#D7F36A" stroke-width="1">
+    <path d="M51 165h137l46 46h59M83 438h104l40-40h76M516 153h90l48 48h52M529 465h88l42-42"/>
+    <path d="M52 165h-18m49 273H27m641-237h32m-55 222h60" stroke-dasharray="3 7"/>
+    <circle cx="188" cy="165" r="4" fill="#D7F36A"/><circle cx="187" cy="438" r="4" fill="#D7F36A"/>
+    <circle cx="606" cy="153" r="4" fill="#D7F36A"/><circle cx="617" cy="465" r="4" fill="#D7F36A"/>
+  </g>
+  <g opacity=".45" stroke="#D7F36A">
+    <circle cx="380" cy="322" r="242"/>
+    <ellipse cx="380" cy="322" rx="300" ry="113" transform="rotate(-27 380 322)"/>
+    <ellipse cx="380" cy="322" rx="284" ry="128" transform="rotate(42 380 322)"/>
+  </g>
+  <g clip-path="url(#sphere-clip)" opacity=".8" stroke="#E3F8AC">
+    <circle cx="382" cy="324" r="177" fill="url(#sphere)" stroke="none"/>
+    <path d="M191 269c100-74 284-107 386-56M196 304c114-63 264-77 375-45M204 350c121-43 239-51 355-24M216 399c118-25 225-27 329-7M254 458c92-8 177-7 265 4" opacity=".52"/>
+    <path d="M282 154c-51 111-65 253-17 342m71-346c-28 126-34 255-5 349m61-350c-4 123 0 238 22 345m55-327c27 118 42 220 70 301" opacity=".4"/>
+    <path d="M197 242 571 425M213 205l347 208M198 384l369-149M231 454l293-249" opacity=".24"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path fill="url(#metal)" d="m391 216 110 64-111 63-111-63 112-64Z"/>
+    <path fill="#E76B4B" d="m279 280 111 63v128l-111-64V280Z"/>
+    <path fill="url(#side)" d="m390 343 111-63v127l-111 64V343Z"/>
+    <path stroke="#FFD1A5" stroke-opacity=".6" d="m391 216 110 64-111 63-111-63 112-64Z"/>
+    <path stroke="#FFB995" stroke-opacity=".42" d="m279 280 111 63v128m0-128 111-63"/>
+    <path fill="#202A29" d="m390 286 43 25-43 25-43-25 43-25Z"/>
+    <path stroke="#D7F36A" stroke-width="2" d="m390 297 24 14-24 14-24-14 24-14Z"/>
+  </g>
+  <g fill="#D7F36A">
+    <circle cx="110" cy="290" r="3"/><circle cx="638" cy="337" r="3"/>
+    <circle cx="562" cy="104" r="2"/><circle cx="164" cy="501" r="2"/>
+    <circle cx="598" cy="514" r="2"/>
+  </g>
+  <g fill="#F1EFE8" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">
+    <text x="54" y="150">SYSTEM 01 / DIGITAL INFRASTRUCTURE</text>
+    <text x="505" y="488">SIGNAL / 06.26</text>
+    <text x="62" y="465">HR / FIELD NOTES</text>
+  </g>
+</svg>
