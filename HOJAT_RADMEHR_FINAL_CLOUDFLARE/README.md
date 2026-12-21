@@ -27,3 +27,9 @@
 - Investment partnership wording is a non-guaranteed proposal, not a promise of returns or a claim to be a regulated fund/asset manager. Obtain jurisdiction-specific legal review before offering or operating any arrangement.
 - Translations are first-pass localized copy and should receive native-speaker review before broad international publication.
 - Review CSP and HSTS settings against final hosting configuration and all third-party services before production.
+
+## Project documentation
+
+Higher-level project governance and delivery records are maintained in `/docs/`.
+
+The shared interface uses an original editorial visual system and locally hosted SVG artwork; it does not depend on third-party font or image CDNs.
